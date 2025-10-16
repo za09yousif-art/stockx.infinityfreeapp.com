@@ -1,0 +1,2 @@
+# stockx.infinityfreeapp.com
+stock
